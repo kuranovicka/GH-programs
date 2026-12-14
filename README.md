@@ -8,13 +8,13 @@
 
 
 In short, what is new?
-1. Renamed the program to GH Programs 1.1, due to GitHub naming rules.
+1. Renamed the program to GH Programs 1.1.
 2. Added search across program versions (releases).
 3. Added full renaming and deleting for both repositories and releases.
 4. Fixed options when editing applications.
 
 Ukratko, šta je novo?
-1. Promenjen naziv programa u GH Programs 1.1, zbog GitHub pravila o nazivu.
+1. Promenjen naziv programa u GH Programs 1.1.
 2. Omogućena pretraga po verzijama programa.
 3. Omogućeno preimenovanje i brisanje u celosti — i repozitorijuma i izdanja (Release).
 4. Popravljene opcije pri izmeni aplikacija.
